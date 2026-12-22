@@ -1,3 +1,9 @@
+## 0.2.0 - 22/12/2026
+### Removed
+* The Android and iOS plugin code. It was the plugin template and nothing called it, so the package is now pure Dart and no longer
+  applies the Kotlin Gradle Plugin or needs CocoaPods
+* The unused Device Info Plus dependency
+
 ## 0.1.1 - 30/12/2025
 ### Updated
 * Dependency updates
