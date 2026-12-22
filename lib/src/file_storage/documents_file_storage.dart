@@ -26,7 +26,7 @@ class DocumentsFileStorage extends FileStorage {
   Future<Uint8List?> read(String filename) async {
     try {
       final file = await _localFile(filename);
-      return file.readAsBytes();
+      return await file.readAsBytes();
     } catch (e) {
       return null;
     }
