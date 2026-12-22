@@ -4,6 +4,9 @@
   applies the Kotlin Gradle Plugin or needs CocoaPods
 * The unused Device Info Plus dependency
 
+### Fixed
+* Reading a file that does not exist returns null instead of throwing
+
 ## 0.1.1 - 30/12/2025
 ### Updated
 * Dependency updates
